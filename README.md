@@ -69,7 +69,7 @@ A modern, responsive React application that provides essential cryptographic too
 
 1. Clone the repository:
 ```bash
-git clone https://github.com/yourusername/crypto-utility-dashboard.git
+git clone https://github.com/gobektaha/crypto-utility-dashboard.git
 cd crypto-utility-dashboard
 ```
 
